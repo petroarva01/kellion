@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kellion</title>
+    <meta name="description" content="Pravoslavni kalendar · Orthodox calendar · Православный календарь" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kellion" />
+    <meta property="og:description" content="Pravoslavni kalendar · Orthodox calendar · Православный календарь" />
+    <meta property="og:url" content="https://petroarva01.github.io/kellion/" />
+    <meta property="og:image" content="https://petroarva01.github.io/kellion/kellion.png" />
+    <link rel="icon" href="kellion.png" />
+    <style>
+      body {
+        min-height: 100vh;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        background: #f5efe3;
+        color: #1f1b16;
+        font-family: system-ui, sans-serif;
+        text-align: center;
+      }
+      img {
+        width: 112px;
+        border-radius: 24px;
+      }
+      h1 {
+        margin: 0;
+        font: 500 40px Georgia, serif;
+      }
+      p {
+        margin: 0 24px 8px;
+        color: #6b6154;
+        line-height: 1.5;
+      }
+      a {
+        box-sizing: border-box;
+        width: 240px;
+        padding: 16px;
+        border-radius: 16px;
+        background: #9e2b25;
+        color: #fffbf3;
+        font-weight: 600;
+        text-decoration: none;
+      }
+    </style>
+    <script>
+      const isIos =
+        /iPhone|iPad|iPod/.test(navigator.userAgent) ||
+        (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+      if (isIos) location.replace("https://apps.apple.com/app/id6819592553");
+      else if (/Android/.test(navigator.userAgent))
+        location.replace(
+          "https://play.google.com/store/apps/details?id=com.teosit.agiorit&referrer=utm_source%3Dapp_share",
+        );
+    </script>
+  </head>
+  <body>
+    <img src="kellion.png" alt="" />
+    <h1>Kellion</h1>
+    <p>Pravoslavni kalendar<br />Orthodox calendar<br />Православный календарь</p>
+    <a href="https://play.google.com/store/apps/details?id=com.teosit.agiorit&referrer=utm_source%3Dapp_share">Google Play</a>
+    <a href="https://apps.apple.com/app/id6819592553">App Store</a>
+  </body>
+</html>
